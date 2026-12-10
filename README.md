@@ -1,2 +1,4 @@
-# cap-reussite
-Application éducative de formation et préparation aux concours
+# CAP REUSSITE - serveur IA
+Version de developpement. GitHub Pages ne peut servir que les fichiers statiques. Ne jamais publier une cle API.
+Pour un essai local sur ordinateur avec Docker Compose, definir DB_PASSWORD (mot de passe fort, caracteres URL compatibles) et OPENAI_API_KEY dans un fichier .env prive, puis lancer docker compose up --build. Ouvrir http://localhost:8000. Creer un compte puis se connecter dans Espace connecte. Les appels IA peuvent etre factures. Le modele est configurable par OPENAI_MODEL. Pour un deploiement public, ajouter HTTPS, gestion des secrets, sauvegardes, quotas par compte et limiteur partage. Les comptes et fiches serveur ne synchronisent pas encore toutes les donnees locales. Ne pas saisir de donnees medicales personnelles. Les contenus ne sont pas valides par des experts.
+Tests : python -m unittest discover -s tests -p test_api.py ; python -m unittest discover -s tests -p test_tutor_connected.py. Les tests fournisseur sont simules, sans cle reelle. PostgreSQL, navigateur, iPhone et deploiement non verifies dans cette livraison.
